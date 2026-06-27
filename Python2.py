@@ -4,3 +4,6 @@ def greetingsprint(x):
 
 def greet():
     print("from the program 10")
+
+def good()
+    print("good day")
